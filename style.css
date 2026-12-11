@@ -8,4 +8,80 @@ html , body {
     color: white;
     height: 100%;
     width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main{
+    display: flex;
+    
+    
+    
+    width: 40%;
+    height: 40%;
+    border: 2px solid black;
+    border-radius: 50px;
+}
+.get-task{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    margin-top: 2.4%;
+    justify-content: center;
+    
+}
+.input {
+ height: 2.5%;
+width: 45%;
+ border: none;
+ padding: 3%;
+ border-radius: 1rem;
+ background: #e8e8e8;
+ box-shadow: 2px 2px 5px #c5c5c5,
+		-2px -2px 5px #ffffff;
+ transition: 0.3s;
+ margin-right: 10px;
+ font-weight: 600;
+ 
+}
+
+.input:focus {
+ outline-color: #e8e8e8;
+ background: #e8e8e8;
+ box-shadow: inset 2px 2px 5px #c5c5c5,
+		inset -2px -2px 5px #ffffff;
+ transition: 0.3s;
+}
+button {
+ height: 10%;
+ width: 17%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 5px;
+ font-family: inherit;
+ font-size: 12px;
+ font-weight: 500;
+ text-transform: uppercase;
+ letter-spacing: 0.4px;
+ color: black;
+ background-color: #e0e8ef;
+ border-style: solid;
+ border-width: 2px 2px 2px 2px;
+ border-color: rgba(255, 255, 255, 0.333);
+ border-radius: 40px 40px 40px 40px;
+ padding: 10px;
+ transform: translate(0px, 0px) rotate(0deg);
+ transition: 0.2s;
+ box-shadow: -4px -2px 16px 0px #ffffff, 4px 2px 16px 0px rgb(95 157 231 / 48%);
+}
+
+button:hover {
+ color: #516d91;
+ background-color: #E5EDF5;
+ box-shadow: -2px -1px 8px 0px #ffffff, 2px 1px 8px 0px rgb(95 157 231 / 48%);
+}
+
+button:active {
+ box-shadow: none;
 }
