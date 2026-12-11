@@ -13,26 +13,52 @@ html , body {
     justify-content: center;
 }
 main{
-    display: flex;
-    
-    
-    
-    width: 40%;
+     width: 40%;
     height: 40%;
     border: 2px solid black;
     border-radius: 50px;
 }
 .get-task{
-    height: 100%;
+    height: 12.5%;
     width: 100%;
     display: flex;
     margin-top: 2.4%;
     justify-content: center;
     
 }
+.btns{
+    display: flex;
+    height: 100%;
+    width: 50%;
+    gap: 20px;
+}
+#firstbtn{
+    width: 15.5%;
+}
+.list-container{
+    margin-top: 30px;
+     height:100% ;
+     width: 100%;
+     display: flex;
+     flex-direction: column;
+     gap: 10px;
+}
+.list-items{
+    border: 2px solid black;
+    border-radius: 999px;
+    display: flex;
+    margin: 0px 20px 20px 20px;
+    justify-content: space-between;
+    padding: 2%;
+    align-items: center;
+
+}
+#task{
+    font-size: xx-large;
+}
 .input {
- height: 2.5%;
-width: 45%;
+ height: 100%;
+ width: 45%;
  border: none;
  padding: 3%;
  border-radius: 1rem;
@@ -53,8 +79,8 @@ width: 45%;
  transition: 0.3s;
 }
 button {
- height: 10%;
- width: 17%;
+ height: 100%;
+ width: 45%;
  display: flex;
  align-items: center;
  justify-content: center;
@@ -73,13 +99,14 @@ button {
  padding: 10px;
  transform: translate(0px, 0px) rotate(0deg);
  transition: 0.2s;
- box-shadow: -4px -2px 16px 0px #ffffff, 4px 2px 16px 0px rgb(95 157 231 / 48%);
+ box-shadow: -2px -1px 8px 0px #ffffff, 4px 2px 16px 0px rgb(95 157 231 / 48%);
+ cursor: pointer;
 }
 
 button:hover {
  color: #516d91;
  background-color: #E5EDF5;
- box-shadow: -2px -1px 8px 0px #ffffff, 2px 1px 8px 0px rgb(95 157 231 / 48%);
+ box-shadow: -2px -1px 5px 0px #ffffff, 2px 1px 8px 0px rgb(95 157 231 / 48%);
 }
 
 button:active {
