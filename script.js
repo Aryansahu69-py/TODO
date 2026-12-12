@@ -10,7 +10,10 @@ let renderUi = () => {
     taskarr.forEach((val, index) => {
 
         listContainer.innerHTML += `<div class="list-items">
+            
+            
                 <p id="task" style="text-decoration : ${val.isComplete ? "line-through" : "none"};" >
+                
                 ${val.task}
                 </p>
                 <div class="btns">
