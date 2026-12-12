@@ -102,4 +102,6 @@ button {
 .list-items{
     display: flex;
     justify-content: center;
-    justify-content: space-between}
+    justify-content: space-between;
+    margin-top: 12px;
+}
